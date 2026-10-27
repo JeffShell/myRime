@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuming.full"
-version: "20260302"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -446,6 +446,7 @@ columns:
 𣤧	bbmkl	0
 𲅮	bbmkl	0
 𠧶	bbmkw	0
+𱑖	bbmmm	
 肻	bbmne	0
 𦕢	bbmno	0
 䱅	bbmo	0
@@ -457,6 +458,7 @@ columns:
 鰩	bbnfe	0
 鮇	bbo	0
 𬂧	bbo	0
+𳍘	bbo	0
 鱋	bbqfi	
 𰆆	bbqft	0
 𠧽	bbqjt	0
@@ -643,7 +645,6 @@ columns:
 䱚	bdwko	
 𰘦	bdytk	0
 魚	be	194685
-𳍘	be	0
 ⿂	be	0
 𩶀	bfa	0
 魥	bfccu	
@@ -1126,6 +1127,7 @@ columns:
 𧇻	bhmjk	0
 𧆾	bhmkb	0
 𬵫	bhmkb	0
+𢧝	bhmlk	
 𧈋	bhmmn	0
 𧆴	bhmne	0
 𤮝	bhmsj	0
@@ -1387,6 +1389,7 @@ columns:
 𬵑	bjlro	0
 鮛	bjlxi	0
 𩺷	bjmfo	
+鮔	bjmo	
 𫙗	bjmqi	0
 𩺷	bjmtk	0
 𩵕	bjndi	0
@@ -1811,6 +1814,7 @@ columns:
 𥜏	bkjmb	0
 𬓙	bkjmc	0
 𥛘	bkjmf	
+𥘹	bkjmo	
 𥛘	bkjmt	0
 𮂡	bkjmw	0
 𥚆	bkjnj	0
@@ -1985,6 +1989,7 @@ columns:
 𮂓	bkmjp	0
 𥙖	bkmkb	0
 𫞵	bkmkq	0
+𮂂	bkmld	
 𥙶	bkmlg	0
 𥜡	bkmlk	0
 𲴲	bkmlr	0
@@ -2864,6 +2869,7 @@ columns:
 𩼂	bmjlr	0
 驆	bmjmf	
 𱄷	bmjmn	0
+駏	bmjmo	
 驆	bmjmt	0
 𩡲	bmjnd	0
 鰖	bmjne	0
@@ -3753,6 +3759,7 @@ columns:
 𡔅	bsjjv	0
 𲅜	bsjlr	0
 𨖦	bsjml	0
+𤔋	bsjmo	
 㲕	bsjrm	0
 㥯	bsjsj	0
 𤔌	bsjsj	0
@@ -7345,6 +7352,7 @@ columns:
 𫀼	chhjx	0
 䄲	chhke	
 𥠡	chhkj	0
+𬓳	chhkj	
 𥝤	chhkk	0
 穢	chhkl	5800
 稷	chhkt	2085
@@ -7501,6 +7509,7 @@ columns:
 𩡉	chjmj	0
 𩡙	chjmk	0
 馛	chjmn	0
+秬	chjmo	
 𳋾	chjmp	0
 𥞔	chjmq	0
 𥣐	chjmr	0
@@ -7809,6 +7818,7 @@ columns:
 𰨬	chmlj	0
 𥞘	chmll	0
 𠦿	chmlm	0
+𥞐	chmlm	
 𨃾	chmln	0
 䅒	chmlo	0
 𥟕	chmlq	0
@@ -8735,6 +8745,7 @@ columns:
 𭘂	cjgi	0
 𱑱	cjgi	0
 𣄽	cji	0
+𤌮	cjjth	
 𗗜	cjjvi	0
 𗗞	cjjvi	0
 怼	cjjxo	201
@@ -9604,6 +9615,7 @@ columns:
 뉖	ckffi	0
 𗬍	ckffi	0
 湃	ckffj	5489
+滟	ckffj	
 𢙁	ckffj	0
 𣽏	ckffj	0
 𭰙	ckffj	0
@@ -9857,7 +9869,6 @@ columns:
 浩	ckgdk	70487
 沿	ckgdk	
 𬈻	ckgdk	0
-浩󠄁	ckgdk	0
 浩	ckgdk	0
 沿	ckgdk	
 𪄣	ckgdr	0
@@ -10510,12 +10521,20 @@ columns:
 湣	ckjmj	74
 𢛣	ckjmj	0
 𣇹	ckjmj	0
+𭰨	ckjmj	
 𤃞	ckjmk	0
 𤅵	ckjml	0
 𱩧	ckjmn	0
+𲪰	ckjmn	
+洰	ckjmo	
 泯	ckjmq	4996
+𧕎	ckjmq	
+𣯸	ckjmr	
+𪆂	ckjmr	
+渠	ckjms	
 滭	ckjmt	0
 𱩾	ckjmv	0
+𣵹	ckjmv	
 瀑	ckjmw	23909
 𭳼	ckjmw	0
 㲽	ckjnd	0
@@ -13994,6 +14013,7 @@ columns:
 𪍔	cltjh	0
 𪌫	cltjj	0
 𪌽	cltjl	0
+𪌖	cltjm	
 䴹	cltjs	0
 𪌄	cltjs	0
 𪍨	cltjs	0
@@ -14462,6 +14482,7 @@ columns:
 𫘣	cmjlg	0
 𫘥	cmjll	0
 𮹆	cmjmc	0
+𱅃	cmjmo	
 𘆔	cmjqj	0
 驯	cmjri	3617
 𬴃	cmjrk	0
@@ -14842,6 +14863,7 @@ columns:
 𲛭	cncjc	0
 𫻈	cncjd	0
 𫻂	cncjh	0
+𡡥	cncjs	
 怒	cncjx	167923
 怒	cncjx	0
 𛂑	cncjx	0
@@ -15467,8 +15489,10 @@ columns:
 𱙅	cnjme	0
 𡠚	cnjmf	
 㛰	cnjmj	0
+姖	cnjmo	
 姄	cnjmq	0
 𬷳	cnjmr	0
+𡞮	cnjms	
 𡠚	cnjmt	0
 𡝭	cnjne	0
 𱙗	cnjne	0
@@ -17675,6 +17699,7 @@ columns:
 𧪩	dhjxo	0
 𧨝	dhkdk	0
 訥	dhke	
+䛺	dhkjo	
 𧩓	dhkjx	0
 𧩪	dhkjx	0
 𧦍	dhkka	0
@@ -17995,6 +18020,7 @@ columns:
 𳆯	djcjj	0
 鐋	djcjk	0
 𨫟	djcjs	0
+𨬡	djcjs	
 鉪	djcka	0
 𳆋	djckb	0
 𳆀	djckc	0
@@ -18683,6 +18709,8 @@ columns:
 鈉	djhke	
 鍃	djhkj	0
 鍯	djhkj	0
+鎅	djhkj	
+𭛑	djhkj	
 𧩎	djhkk	0
 𬀺	djhkk	0
 鐬	djhkl	0
@@ -18962,10 +18990,12 @@ columns:
 룇	djjlw	
 𬫐	djjlx	0
 𲇤	djjmc	0
+𰁎	djjmc	
 𨰶	djjmd	0
 鏎	djjmf	
 𨯮	djjmf	
 鍲	djjmj	0
+鉅	djjmo	
 鈱	djjmq	0
 𱥩	djjmq	0
 鏎	djjmt	0
@@ -19714,9 +19744,10 @@ columns:
 鋩	djmlo	0
 鎚	djmlr	2017
 𲇥	djmlt	0
+𬬢	djmlt	
 鉨	djmlx	0
-𨦿	djmly	0
 𮡼	djmly	0
+𨦿	djmly	
 鍩	djmmd	0
 𨮵	djmmg	0
 鑷	djmmm	0
@@ -19740,6 +19771,7 @@ columns:
 𨫳	djmnt	0
 𬫗	djmnv	
 鉺	djmo	0
+詎	djmo	
 𨩉	djmpd	0
 䥈	djmpm	0
 𨮇	djmqf	0
@@ -19775,6 +19807,7 @@ columns:
 鑝	djmtl	0
 𢼷	djmtp	
 𲆖	djmty	0
+𧩆	djmvd	
 鑉	djmvg	0
 銰	djmvi	0
 鐯	djmvj	0
@@ -20096,6 +20129,7 @@ columns:
 𨥙	djsjo	0
 懖	djsjx	0
 𨦕	djsjy	0
+𨦿	djsjy	0
 銛	djske	0
 鋸	djskg	7313
 銭	djskg	0
@@ -21084,6 +21118,7 @@ columns:
 𭉴	dkcjj	0
 𲕯	dkcjk	0
 𠽞	dkcjl	0
+𠹱	dkcjs	
 𠾾	dkcjv	0
 𫪍	dkcjx	0
 呭	dkcka	0
@@ -21467,6 +21502,7 @@ columns:
 𰈎	dkdjl	0
 𱕊	dkdjl	0
 𱕵	dkdjl	0
+𱜗	dkdjm	
 𡁳	dkdjn	0
 𡅚	dkdjn	0
 丳	dkdjo	0
@@ -21691,6 +21727,7 @@ columns:
 𡼚	dkdvd	0
 𫪟	dkdvd	0
 𠿋	dkdvf	0
+𠴺	dkdvg	0
 𭍏	dkdvg	0
 𠱖	dkdvi	0
 𫩢	dkdvi	0
@@ -22513,6 +22550,7 @@ columns:
 𠲁	dkhkg	0
 𥁴	dkhkg	0
 唿	dkhkj	359
+𠷟	dkhkj	
 吻	dkhkk	56096
 𪡕	dkhkk	0
 噦	dkhkl	0
@@ -22837,11 +22875,11 @@ columns:
 𭈋	dkjkb	0
 𡂏	dkjkc	0
 𪡛	dkjkd	0
-𠀐	dkjke	0
 𠮵	dkjke	0
 𭆽	dkjke	0
 모	dkjke	0
 𘯊	dkjke	0
+	dkjke	0
 𱔇	dkjkf	0
 𡄏	dkjkj	0
 𨞰	dkjkj	0
@@ -22923,6 +22961,7 @@ columns:
 𫫦	dkjmk	0
 𨚼	dkjmn	0
 𱓓	dkjmn	0
+𠰠	dkjmo	
 呡	dkjmq	0
 𠴐	dkjmr	0
 嗶	dkjmt	1765
@@ -23451,6 +23490,7 @@ columns:
 묲	dklff	0
 믿	dklff	0
 㗂	dklfg	0
+𠀐	dklfi	0
 묘	dklfi	0
 𡅩	dklfj	0
 𠷖	dklfk	0
@@ -23687,7 +23727,6 @@ columns:
 𪡽	dklvf	0
 𭍋	dklvg	0
 𠶁	dklvk	0
-𠴺	dklvl	0
 𡅍	dklvl	0
 𫫳	dklvl	0
 𥺔	dklvm	0
@@ -25249,6 +25288,7 @@ columns:
 𠴲	dkwji	0
 𡴜	dkwji	0
 𫪥	dkwjj	0
+𠳔	dkwjm	
 𭌝	dkwjn	0
 吤	dkwjo	0
 𱓹	dkwjs	0
@@ -27232,6 +27272,7 @@ columns:
 㝋	dmlle	0
 迱	dmllr	0
 𭓪	dmllu	0
+𫵰	dmllu	
 宵	dmlne	23528
 𡧵	dmlnt	0
 𡦽	dmlo	0
@@ -31374,7 +31415,6 @@ columns:
 𨗶	ffglr	0
 𰺴	ffglr	0
 𫧐	ffgme	0
-𠑹	ffgmo	0
 𥁄	ffgmo	0
 𮕜	ffgmo	0
 𥁄	ffgmo	0
@@ -31555,6 +31595,7 @@ columns:
 됬	ffjlw	0
 됮	ffjlw	
 됯	ffjlw	
+𪟭	ffjml	
 𤡾	ffjpq	0
 𩥯	ffjqb	0
 嫛	ffjqc	0
@@ -31831,7 +31872,6 @@ columns:
 𢍐	ffmci	0
 𲞣	ffmct	0
 𠥎	ffmdf	0
-𲔬	ffmdf	
 𠥀	ffmdk	0
 𠥧	ffmdk	0
 𱒏	ffmdk	0
@@ -34380,7 +34420,6 @@ columns:
 𭷑	flkvi	0
 𱇒	fllbi	0
 𗶘	fllci	0
-𡤼	flle	0
 𠄮	fllfi	0
 𩐆	fllfi	0
 𪜆	fllfo	0
@@ -35170,9 +35209,12 @@ columns:
 𲓷	fpfhr	0
 𬼉	fpfhs	0
 𭧣	fpfji	0
+𮱑	fpfmc	
+艳	fpfmj	
 𠂓	fpfns	0
 𱈗	fpfo	0
 𘢄	fpfo	0
+	fpfo	0
 𡙎	fpfpd	0
 𡚌	fpfpd	0
 𭑈	fpfpd	0
@@ -35492,7 +35534,6 @@ columns:
 𗹩	fpjxv	0
 𗹫	fpjxv	0
 𘬵	fpkba	0
-𭀡	fpkck	0
 𡗣	fpkdi	0
 𤘌	fpkdk	0
 𳎚	fpkdk	0
@@ -38583,6 +38624,7 @@ columns:
 𧹐	gbglw	0
 𧶴	gbgmc	0
 𧸼	gbgmk	0
+𰷅	gbgmm	
 𮚮	gbgmv	0
 𧸱	gbgmw	0
 𦡺	gbgne	0
@@ -39164,6 +39206,7 @@ columns:
 㕃	gfmci	0
 𠩿	gfmci	0
 𦌂	gfmfi	0
+𠑹	gfmo	0
 𦊐	gfmo	0
 厇	gfmqi	0
 𠨭	gfo	0
@@ -39663,6 +39706,7 @@ columns:
 𫷩	ggjmc	0
 鞸	ggjmf	
 𢌖	ggjmj	0
+𩉸	ggjmo	
 鞸	ggjmt	0
 𢉸	ggjmt	0
 𩎂	ggjnb	
@@ -40022,15 +40066,15 @@ columns:
 𩊋	ggmjs	0
 𱁾	ggmjx	0
 𢈎	ggmkb	0
-𲟉	ggmkc	0
 𱁻	ggmkf	0
+𲟉	ggmkf	0
 𢋍	ggmkg	0
 䪇	ggmkj	0
-𢈘	ggmkl	0
 𲟐	ggmkl	0
 𩃽	ggmkp	0
 𢊋	ggmkt	0
 𫎚	ggmlg	0
+𢈘	ggmlk	0
 𩌟	ggmll	0
 𢊅	ggmlr	0
 𩌝	ggmlr	0
@@ -41060,6 +41104,7 @@ columns:
 𧢤	gjmkq	0
 𲅵	gjmlr	0
 𦔱	gjmo	0
+𦊐	gjmo	
 罠	gjmqi	0
 𭆃	gjmqi	0
 𠪷	gjmrr	0
@@ -42111,6 +42156,7 @@ columns:
 抐	gkhke	
 揔	gkhkj	0
 㧾	gkhkj	0
+𫽜	gkhkj	
 𢪱	gkhkk	0
 𭢴	gkhkl	0
 𢫍	gkhkn	0
@@ -42325,6 +42371,7 @@ columns:
 㨉	gkjmj	0
 𢤎	gkjmj	0
 𫾁	gkjmk	0
+拒	gkjmo	
 抿	gkjmq	8141
 𢳂	gkjmt	0
 𱠻	gkjmt	0
@@ -42557,6 +42604,7 @@ columns:
 揘	gkkro	0
 拴	gkkro	
 𫾙	gkkrw	0
+𭀡	gkksa	0
 𰒼	gkksa	0
 𢯰	gkksf	0
 𢴧	gkksg	0
@@ -44531,6 +44579,7 @@ columns:
 𪋠	gljkl	0
 𪋆	gljll	0
 𪋜	gljmf	
+𪊤	gljmo	
 𪋜	gljmt	0
 𪋺	gljpf	0
 𳐦	gljre	0
@@ -45018,7 +45067,6 @@ columns:
 睋	gmfgk	0
 𥅧	gmfgm	0
 𥈧	gmfgm	0
-𱲴	gmfgm	0
 䀽	gmfhd	0
 矖	gmfhg	0
 𰥢	gmfhh	0
@@ -45115,6 +45163,7 @@ columns:
 𲲟	gmgfh	0
 𨘊	gmgfl	0
 𥈪	gmgfm	0
+𱲴	gmgfm	0
 䁵	gmgft	0
 𣃒	gmgfv	0
 䁲	gmggb	0
@@ -45366,8 +45415,10 @@ columns:
 𥊴	gmjmc	0
 𥉦	gmjmg	0
 䁕	gmjmj	0
+𥄷	gmjmo	
 眠	gmjmq	68589
 𭿱	gmjmr	0
+㷡	gmjmt	
 䀔	gmjnd	0
 𰥨	gmjne	0
 𥆾	gmjnj	0
@@ -45681,6 +45732,7 @@ columns:
 𥆈	gmmlb	0
 𥉂	gmmlg	0
 𬑅	gmmlg	0
+𥅑	gmmlm	
 𥇀	gmmlo	0
 𥅘	gmmlx	0
 睰	gmmmd	0
@@ -46455,6 +46507,7 @@ columns:
 𭷩	gndjf	0
 㿉	gndjg	0
 𰠼	gndjg	0
+𥂷	gndjg	
 𰣶	gndjh	0
 㽶	gndji	0
 𤼂	gndjj	0
@@ -46859,6 +46912,7 @@ columns:
 𢝰	gnhkj	0
 𤙹	gnhkj	0
 𭼙	gnhkj	0
+𤸋	gnhkj	
 物	gnhkk	1139386
 𤵐	gnhkk	0
 𤻀	gnhkl	0
@@ -49147,6 +49201,7 @@ columns:
 𠕨	hkdsm	0
 𠜛	hkdyd	0
 內	hke	103546
+內	hke	0
 𱑂	hkfge	0
 𱑀	hkfhe	0
 𘥵	hkfi	0
@@ -49657,6 +49712,7 @@ columns:
 𪘄	hrjlb	0
 𨕯	hrjlr	0
 𪙦	hrjmc	0
+䶙	hrjmo	
 𰚩	hrjrm	0
 𬷨	hrjrn	0
 𠢑	hrjwl	0
@@ -49756,7 +49812,6 @@ columns:
 𨑉	hrqvd	0
 𮈀	hrqvm	0
 𱌡	hrrdc	0
-𨪖	hrrdj	0
 𠣞	hrre	0
 𠣞	hrre	0
 𪙞	hrrfc	0
@@ -49996,6 +50051,7 @@ columns:
 𣥹	hsjlc	0
 𨖸	hsjll	0
 𣥶	hsjlx	0
+歫	hsjmo	
 𰙣	hsjmq	0
 𭅆	hsjo	0
 𠙑	hsjqj	0
@@ -50616,6 +50672,9 @@ columns:
 𰣚	htkjd	0
 𤱝	htkjg	0
 𤲮	htkjj	0
+𤲂	htkjk	
+界	htkjo	
+𠝹	htkjy	
 畽	htkkl	0
 𭻕	htkli	0
 𲱂	htkmf	0
@@ -51112,7 +51171,7 @@ columns:
 内	hwo	811903
 勽	hwo	0
 𠔿	hwo	0
-內	hwo	0
+內	hwo	
 𤣼	hwrnd	0
 𦌍	hwsjc	0
 𫤩	hwsjx	0
@@ -51614,7 +51673,6 @@ columns:
 趔	hzfjy	1298
 趰	hzfkv	0
 𧺦	hzfli	0
-𧺖	hzfll	0
 𧼆	hzfls	0
 𧼸	hzfme	0
 𧺹	hzfmo	0
@@ -51868,6 +51926,7 @@ columns:
 𳃆	hzjlr	0
 𧾉	hzjlt	0
 䟆	hzjmf	
+𧺹	hzjmo	
 𧻎	hzjmq	0
 䟆	hzjmt	0
 𰷽	hzjrh	0
@@ -51962,6 +52021,7 @@ columns:
 𧽞	hzlfb	0
 𧽻	hzlfd	0
 𧺐	hzlfi	0
+𧺖	hzlfi	0
 赻	hzlfp	0
 赶	hzlga	154322
 𦣺	hzlgi	0
@@ -52860,7 +52920,6 @@ columns:
 丰	jfe	46304
 𘡡	jfe	0
 	jfe	0
-	jfe	0
 𗅖	jffci	0
 𤰃	jffi	0
 𭝢	jffjj	0
@@ -53127,6 +53186,7 @@ columns:
 𦔈	jfkjj	0
 𦓻	jfkjk	0
 𦓼	jfkjl	0
+耟	jfkjm	
 𦓨	jfkjs	0
 𦓸	jfkjt	0
 𦓧	jfkkb	0
@@ -53172,8 +53232,8 @@ columns:
 𬚐	jfkmj	0
 𦓳	jfkmk	0
 𦔚	jfkmk	0
-𦓮	jfkml	0
 𦔒	jfkml	0
+𦓮	jfkml	
 𦔋	jfkmm	0
 𦓷	jfkmn	0
 䎯	jfkmp	0
@@ -53203,6 +53263,7 @@ columns:
 𦔘	jfksj	0
 耜	jfksm	304
 耘	jfksn	11863
+𦓮	jfksn	0
 𦔁	jfksn	0
 𮋫	jfksw	0
 𦓱	jfktd	0
@@ -53246,7 +53307,6 @@ columns:
 𗄬	jflnd	0
 𳄗	jflro	0
 𣆞	jflse	0
-𠂁	jflte	0
 𪰈	jflu	0
 𭥖	jflu	0
 𣉓	jflvd	0
@@ -53650,6 +53710,7 @@ columns:
 骲	jghjs	0
 𰑟	jghjx	0
 𭜹	jghkj	0
+𩳻	jghkj	
 𩲐	jghkk	0
 骴	jghlb	0
 𮪲	jghlr	0
@@ -53888,21 +53949,31 @@ columns:
 𩩦	jglys	
 𩲇	jglzi	0
 𣊍	jgma	0
+𢀱	jgmbc	
+乬	jgmci	
+巪	jgmci	
 魃	jgmcn	580
 䯋	jgmcn	0
+𲞣	jgmct	
 𩳷	jgmdf	0
+𲔬	jgmdf	
 𰏋	jgmdk	0
+𱒏	jgmdk	
+𲔬	jgmdm	
 𩨽	jgmdo	0
 𩪼	jgmdw	0
 𩵄	jgmdw	0
 𩪫	jgmfb	0
 𠖡	jgmfj	0
+𲞥	jgmfj	
 𱅮	jgmfl	0
 𱆙	jgmfl	0
 髒	jgmfm	16644
 𩴓	jgmfp	0
 𩩥	jgmfs	0
 𩴴	jgmfv	0
+𪩤	jgmfy	
+𱜛	jgmgh	
 𩩽	jgmgj	0
 䯦	jgmgn	0
 𩴾	jgmgn	0
@@ -53912,40 +53983,67 @@ columns:
 𩳸	jgmht	0
 𩵉	jgmht	0
 𲻬	jgmjb	0
+𡬡	jgmjc	
+𱜝	jgmjg	
 𩪄	jgmjj	0
 髓	jgmjl	21380
 䯝	jgmjn	0
 𩪝	jgmjv	0
 𩪏	jgmjw	0
+𰑋	jgmjx	
+𢀥	jgmjy	
 曠	jgmkb	7313
 𣋷	jgmkb	0
 𭘎	jgmkj	0
+𪩩	jgmkl	
 𩪀	jgmlr	0
+𨒑	jgmlr	
 𩲪	jgmlx	0
 𮪰	jgmmd	0
 𩩁	jgmng	
 髄	jgmnl	0
+𢀬	jgmnn	
 𩩣	jgmnn	
 𰏊	jgmns	0
 𲌌	jgmns	0
+𢀨	jgmny	
 昷	jgmo	0
+巨	jgmo	
 𩲽	jgmo	0
 𬴿	jgmo	0
+𰋝	jgmpd	
 𩪎	jgmpm	0
 𬴽	jgmqi	0
+螶	jgmqq	
+𪩥	jgmrd	
+𲞡	jgmrd	
+𩿝	jgmrn	
+𢀲	jgmsg	
 𩴃	jgmsj	0
+𭩢	jgmsm	
 𫶮	jgmsn	0
 𱢓	jgmso	0
+𪩦	jgmss	
 𣊥	jgmth	0
 𩨿	jgmth	0
+𢀭	jgmtn	
+𢼑	jgmtp	
 𩪒	jgmvj	0
 魃	jgmvn	
 䯋	jgmvn	
+𲞦	jgmvn	
+𢀦	jgmvv	
 髉	jgmwc	0
 𩪭	jgmwc	0
+𭘈	jgmwc	
 曞	jgmwe	0
+𢀧	jgmwh	
+𱜙	jgmwh	
+𲐮	jgmwk	
+𪩪	jgmwl	
 𩴊	jgmws	0
 𲆑	jgmyf	0
+䢹	jgmyf	
 𩲥	jgndk	0
 䯕	jgndo	0
 𩲞	jgne	0
@@ -54540,9 +54638,13 @@ columns:
 𰖦	jjmfk	0
 𭨋	jjmfo	
 㬆	jjmji	0
+𪰩	jjmkg	
 𭨃	jjmnd	0
 𰖊	jjmnd	0
+昛	jjmo	
+𪥖	jjmpd	
 𱡾	jjmqi	0
+煚	jjmth	
 𭨋	jjmtk	0
 𪱆	jjmto	0
 曝	jjmwk	8762
@@ -54629,6 +54731,7 @@ columns:
 𮨁	jkcge	0
 晟	jkci	4195
 晠	jkci	0
+𱳦	jkcjs	
 𣇭	jkcke	0
 𬑴	jkcle	0
 𡳿	jkclf	0
@@ -54834,6 +54937,9 @@ columns:
 𭭎	jkjlq	0
 𱳧	jkjlr	0
 𥏓	jkjmc	0
+𩰤	jkjml	
+矩	jkjmo	
+榘	jkjms	
 昲	jkjo	0
 𮀁	jkjre	0
 矪	jkjse	0
@@ -56602,7 +56708,6 @@ columns:
 𫞖	jsmnd	0
 艈	jsmng	
 䒆	jsmnt	
-𦣤	jsmo	
 𰙁	jsmpd	0
 𱽂	jsmpe	0
 𧊈	jsmqh	0
@@ -56634,6 +56739,7 @@ columns:
 𨾧	jsmwc	0
 𰰐	jsmwj	0
 刡	jsmyd	0
+𠂁	jsndi	0
 𲤑	jsndi	0
 艇	jsndo	41767
 𭦦	jsne	0
@@ -57300,6 +57406,7 @@ columns:
 𣅋	jxci	0
 𪬏	jxcji	0
 𗄶	jxcjo	0
+𱟏	jxcjs	
 𢟗	jxcjv	0
 怈	jxcka	0
 𢚽	jxckc	0
@@ -58002,7 +58109,9 @@ columns:
 惽	jxjmj	0
 𡖠	jxjmj	0
 𰋑	jxjmk	0
+𢆢	jxjmm	
 𲚷	jxjmn	0
+怇	jxjmo	
 怋	jxjmq	0
 𧣡	jxjms	0
 㷇	jxjmt	0
@@ -58574,6 +58683,7 @@ columns:
 𮲈	jxnhy	0
 𬸁	jxni	0
 𢚝	jxnjk	0
+𭞯	jxnjm	
 悛	jxnkt	64
 忭	jxnkx	19
 𭜢	jxnmc	0
@@ -60684,6 +60794,8 @@ columns:
 𢎞	kgci	0
 𲏔	kgci	0
 𢏠	kgcjg	0
+𩱮	kgcjl	
+㣄	kgcjs	
 𩱆	kgckl	0
 𩱣	kgckl	0
 𭚵	kgclf	0
@@ -61030,6 +61142,7 @@ columns:
 𩎡	kgjmf	0
 𱑓	kgjmf	
 艴	kgjmj	21
+弡	kgjmo	
 𬝱	kgjmp	0
 㢯	kgjmq	0
 彃	kgjmt	0
@@ -64084,6 +64197,7 @@ columns:
 𰐸	krjlv	0
 𢔕	krjmc	0
 𢕏	krjmf	
+衐	krjmn	
 𢕏	krjmt	0
 𢖔	krjmw	0
 𢕬	krjnh	0
@@ -65373,6 +65487,7 @@ columns:
 𠀝	kxjke	0
 辧	kxjkx	0
 㦚	kxjkx	0
+𨐣	kxjms	
 𨐜	kxjtk	0
 忑	kxjxo	5146
 𰺫	kxkfb	
@@ -65823,7 +65938,6 @@ columns:
 𱊐	lblkx	0
 𨜡	lblky	0
 𩬈	lbllb	0
-㐂󠄁	lbllb	0
 𩫶	lblle	0
 𩮇	lbllf	0
 𣬂	lbllg	0
@@ -67194,8 +67308,10 @@ columns:
 𩒖	lglge	0
 麉	lglgl	0
 𥅝	lglgm	
+𨪖	lglhd	
 𗂲	lglhf	0
 𤦡	lglhk	0
+𤦡	lglhn	
 𢏗	lglkg	
 𗁼	lglkl	0
 𗍍	lglkl	0
@@ -67530,6 +67646,7 @@ columns:
 饣	lka	0
 ⻠	lka	0
 𠔂	lkba	0
+	lkba	0
 𬲥	lkbbu	0
 馁	lkbcn	1501
 𢾊	lkbcu	0
@@ -67640,6 +67757,7 @@ columns:
 馄	lkjll	783
 𬳑	lkjll	0
 𬲸	lkjlr	0
+𪩧	lkjmo	
 馃	lkjsm	6
 𭝵	lkjxo	0
 𬳆	lkkcn	0
@@ -67826,6 +67944,7 @@ columns:
 𮋑	llfhx	0
 𩠹	llfhz	0
 孒	llfi	0
+𡤼	llfi	0
 𬼶	llfi	0
 𨕧	llflr	0
 𠅮	llflu	0
@@ -68434,6 +68553,7 @@ columns:
 糺	lsci	0
 𭭘	lsci	0
 𲷶	lscjg	0
+𦄽	lscjs	
 𦄇	lscjv	0
 紲	lscka	0
 𰫡	lscke	0
@@ -69032,9 +69152,11 @@ columns:
 𱺂	lsjmg	0
 𦃴	lsjmh	0
 緡	lsjmj	0
+䋌	lsjmo	
 䋋	lsjmq	0
 𦁁	lsjmr	0
 𦅿	lsjmr	0
+𦂘	lsjms	
 縪	lsjmt	0
 𦆿	lsjmw	0
 紉	lsjnd	1260
@@ -70524,7 +70646,6 @@ columns:
 𧛫	ltknt	0
 𠞬	ltkny	0
 𬽈	ltko	0
-直󠄆	ltko	0
 𠅲	ltkpd	0
 𠅺	ltkqs	0
 𮬭	ltkrn	0
@@ -70766,6 +70887,7 @@ columns:
 𠔚	ltnmk	0
 𨓋	ltnml	0
 𬗐	ltnml	0
+𨕕	ltnml	
 𱯁	ltnmr	0
 𱎘	ltnmv	0
 𬛠	ltnnc	0
@@ -71301,6 +71423,7 @@ columns:
 𘢧	lxci	0
 𘢨	lxci	0
 𘮨	lxci	0
+	lxci	0
 𥨙	lxcjg	0
 𥧎	lxcji	0
 𡮛	lxcjv	0
@@ -71517,6 +71640,7 @@ columns:
 𩓍	lxfmg	0
 㝹	lxfmg	
 𡮗	lxfml	0
+𮞭	lxfml	
 㝹	lxfmn	0
 𦕉	lxfmo	0
 𥤭	lxfmq	0
@@ -72063,6 +72187,7 @@ columns:
 𥦇	lxmlj	0
 𭓓	lxmlm	0
 𭓚	lxmlm	0
+𮃻	lxmlm	
 敩	lxmlt	0
 𱊉	lxmlx	0
 学	lxmlz	676205
@@ -73184,9 +73309,11 @@ columns:
 𧂧	mccjl	0
 𮑉	mccjl	0
 𱾈	mccjl	0
+菃	mccjm	
 𮑨	mccjn	0
 𫊓	mccjr	0
 薻	mccjs	0
+蕖	mccjs	
 𧃡	mccjs	0
 𮏿	mccjs	0
 薭	mccjt	0
@@ -74771,6 +74898,7 @@ columns:
 䓤	mchkj	0
 𢣋	mchkj	0
 𪏅	mchkj	
+𫈨	mchkj	
 𬹓	mchkj	
 芴	mchkk	13
 𪏏	mchkk	
@@ -75180,6 +75308,7 @@ columns:
 𣊣	mcjmj	0
 𦳜	mcjmj	0
 𮶲	mcjmj	0
+苣	mcjmo	
 𧄊	mcjmp	0
 苠	mcjmq	1
 𦾥	mcjmr	0
@@ -75949,7 +76078,7 @@ columns:
 蒶	mclkj	0
 𮒴	mclkj	0
 𠦶	mclkj	
-㣋	mclkk	0
+㣋	mclkk	
 𦮃	mclkl	0
 𮏢	mclkq	0
 蔉	mclkt	0
@@ -76081,8 +76210,7 @@ columns:
 𦾯	mclsw	0
 䕍	mcltd	0
 𮑗	mcltd	0
-丼	mclte	0
-𠂀	mclte	0
+丼	mclte	
 𬟕	mcltk	0
 蘕	mcltl	0
 䒾	mclto	0
@@ -76154,8 +76282,8 @@ columns:
 𲽷	mclxt	0
 𦹭	mclyb	0
 㔈	mclyd	0
-𠛜	mclyd	0
-𨚢	mclyf	0
+𠛜	mclyd	
+𨚢	mclyf	
 蓝	mclyg	113781
 蔙	mclyh	0
 𲽛	mclyh	0
@@ -76164,7 +76292,7 @@ columns:
 葹	mclym	0
 菸	mclys	
 𱾊	mclyt	0
-𡌁	mclyv	0
+𡌁	mclyv	
 芓	mclzi	0
 𦱷	mcmbb	0
 𰱈	mcmbk	0
@@ -76366,6 +76494,7 @@ columns:
 𬝂	mcmlg	0
 𧁖	mcmlh	0
 荐	mcmll	15011
+𦱱	mcmlm	
 𦴎	mcmlq	0
 𮐕	mcmlr	0
 萦	mcmls	3013
@@ -78757,7 +78886,6 @@ columns:
 𧡦	mdmgj	0
 𱻾	mdmjx	0
 𦕹	mdmns	0
-⻕	mdmo	0
 𲔞	mdmqi	0
 聺	mdnbk	0
 䦾	mdngo	0
@@ -78765,7 +78893,6 @@ columns:
 𫆅	mdno	
 𰕖	mdntp	
 𠂤	mdo	0
-㠯	mdo	0
 	mdo	0
 𦗞	mdpdk	0
 𦒣	mdphk	0
@@ -79749,6 +79876,7 @@ columns:
 𧕱	mjmqh	0
 𦕛	mjmqi	0
 𢑰	mjmsj	0
+𬋀	mjmth	
 𬜝	mjngn	0
 𦖆	mjnjx	0
 𠖇	mjpda	0
@@ -79983,9 +80111,18 @@ columns:
 𘃲	mllvi	0
 𠢒	mllwl	0
 𦗒	mllyf	0
+𲏘	mlmci	
 𫩁	mlmcu	0
+𰀥	mlmle	
 𡖈	mlmlg	0
+𢍀	mlmmc	
+𮨘	mlmmo	
+𰀦	mlmmo	
+㠯	mlmo	
+㠯	mlmo	
 𤟶	mlmpq	0
+𲉕	mlmtj	
+𩝵	mlmwk	
 𫹬	mlndi	0
 𘤾	mlndi	0
 𘤿	mlndi	0
@@ -80163,6 +80300,7 @@ columns:
 𫆍	mnhne	0
 𦗏	mnhyf	0
 𫆆	mnjka	0
+𢆩	mnjlg	
 𭐴	mnjxi	0
 𮋰	mnktp	0
 𭵈	mnmbb	0
@@ -81467,7 +81605,6 @@ columns:
 𢆐	mzflg	0
 ㌨	mzfpe	0
 𢁛	mzftj	0
-直󠄇	mzgci	0
 𠕆	mzhfi	0
 𭁤	mzhmh	0
 𭁬	mzhmn	0
@@ -82560,7 +82697,9 @@ columns:
 𦣙	njlto	0
 𦚪	njmci	0
 𦝮	njmji	0
+𰮒	njmo	
 𦛾	njmre	0
+𤋝	njmth	
 𣎦	njmto	0
 𦢊	njmwk	0
 肕	njndi	0
@@ -84549,7 +84688,9 @@ columns:
 𬦢	nzjme	0
 蹕	nzjmf	
 𲃯	nzjmk	0
+距	nzjmo	
 䟨	nzjmq	0
+𲿯	nzjmq	
 蹕	nzjmt	756
 𨇅	nzjmw	0
 𮛞	nzjmw	0
@@ -85844,6 +85985,7 @@ columns:
 𭨀	pdjlf	0
 𨕌	pdjlr	0
 𳄝	pdjlr	0
+奆	pdjmo	
 𤑌	pdjnb	0
 奛	pdjne	0
 𳉧	pdjne	0
@@ -86327,6 +86469,7 @@ columns:
 𳉌	pfjfi	0
 䰰	pfjgo	0
 𨖛	pfjlr	0
+𭑌	pfjmo	
 𩃴	pfjne	0
 𩁹	pfjo	0
 𩂼	pfjvi	0
@@ -86491,6 +86634,7 @@ columns:
 雹	phjsi	1794
 𱁗	phkba	0
 𳉐	phkdi	0
+𩇁	phkjo	
 䨚	phkjx	0
 𩂂	phkka	0
 𩂜	phknd	0
@@ -86787,6 +86931,7 @@ columns:
 𭸐	pqcfy	0
 𤟠	pqchn	0
 𲯌	pqchw	0
+𤡷	pqcjs	
 狌	pqcke	0
 𤞁	pqcld	
 猍	pqcle	0
@@ -87163,6 +87308,7 @@ columns:
 猑	pqjll	0
 𱮱	pqjlt	0
 𤠺	pqjmf	
+𤝙	pqjmo	
 𬌭	pqjmq	0
 𤠺	pqjmt	0
 𤠏	pqjnh	0
@@ -87954,6 +88100,7 @@ columns:
 䝣	pscfs	0
 𧳌	pscgo	
 𧲠	psci	0
+䝣	pscjs	
 𧳟	pscle	0
 𧴝	pscmk	0
 𧳌	pscqj	0
@@ -88082,6 +88229,7 @@ columns:
 𧳁	psjjx	0
 貋	psjlg	0
 𧳢	psjll	0
+𧲽	psjmo	
 𧳺	psjnh	0
 𧴙	psjnh	0
 𧴞	psjnl	0
@@ -88776,6 +88924,7 @@ columns:
 𩘞	qfyvm	0
 	qgfi	0
 丱	qgi	0
+	qgi	0
 𥝄	qgkvn	0
 𪓓	qgssj	0
 𠇿	qgwo	0
@@ -88861,6 +89010,7 @@ columns:
 𧈞	qhci	0
 𧍌	qhcjd	0
 𧐹	qhcjj	0
+蟝	qhcjs	
 𮓽	qhcka	0
 𲾪	qhckc	0
 﨡	qhcke	0
@@ -89236,6 +89386,7 @@ columns:
 𧑅	qhhkc	0
 蚋	qhhke	
 䗓	qhhkj	0
+𧎁	qhhkj	
 𧉚	qhhkk	0
 𮕃	qhhkl	0
 𧏧	qhhkt	0
@@ -89358,7 +89509,9 @@ columns:
 𲿰	qhjmc	0
 𮓳	qhjme	0
 𧏻	qhjmf	
+蚷	qhjmo	
 𧉬	qhjmq	0
+𮔟	qhjms	
 𧏻	qhjmt	0
 𧋿	qhjmw	0
 𧔙	qhjmw	0
@@ -89696,6 +89849,7 @@ columns:
 𧎦	qhmkn	0
 𮔎	qhmkq	0
 𧐞	qhmkx	0
+𧔸	qhmld	
 𧔠	qhmlf	0
 䖹	qhmlg	0
 螆	qhmll	
@@ -90884,6 +91038,7 @@ columns:
 𤣫	rci	0
 𤩉	rcjdk	0
 𤧘	rcji	0
+璖	rcjsm	
 𲯳	rcjsm	0
 玴	rcka	0
 珄	rcke	0
@@ -91011,6 +91166,7 @@ columns:
 𪼭	rdjjx	0
 𤪥	rdjkd	0
 璏	rdjlb	
+𣁔	rdjmo	
 琻	rdjo	0
 𪯧	rdjo	0
 𭺋	rdjqh	0
@@ -91153,6 +91309,7 @@ columns:
 𰢑	rfji	0
 𲈾	rfjme	0
 𲈿	rfjme	0
+𲣸	rfjmo	
 玗	rfjo	0
 𤩮	rfjqk	0
 𭹚	rfjro	0
@@ -91414,6 +91571,7 @@ columns:
 𪐼	rhhjs	0
 𪒥	rhhkc	0
 𫜚	rhhkj	0
+𪑹	rhhkj	
 璆	rhhkk	10
 𪒩	rhhkl	0
 𤫤	rhhls	0
@@ -91456,6 +91614,7 @@ columns:
 𪐭	rhkfk	0
 黓	rhki	0
 𮮔	rhkjd	0
+琾	rhkjo	
 𢜍	rhkjx	0
 𤦏	rhkjx	0
 𤧚	rhkjx	0
@@ -92447,7 +92606,9 @@ columns:
 瑉	rjmji	0
 𬁂	rjmji	0
 𭚗	rjmnd	0
+𭸾	rjmo	
 珉	rjmqi	2392
+𤦲	rjmsm	
 㻫	rjmtk	0
 𰢗	rjmtk	0
 𡥭	rjnbl	0
@@ -92496,6 +92657,7 @@ columns:
 𡴺	rjvka	0
 𤤼	rjvka	0
 𱯂	rjvmi	0
+	rjxci	0
 严	rjxga	126723
 䴡	rjxgl	0
 𪇾	rjxgr	0
@@ -92601,6 +92763,7 @@ columns:
 𰦲	rkcjc	0
 𥔜	rkcji	0
 𥔡	rkcji	0
+磲	rkcjs	
 𥑥	rkcke	0
 砀	rkckk	168
 䂾	rkcle	0
@@ -93051,6 +93214,7 @@ columns:
 𤫂	rkhkb	0
 𲳢	rkhkd	0
 𰸻	rkhkg	0
+𥔅	rkhkj	
 斖	rkhkq	0
 䂣	rkhlb	0
 𲄬	rkhll	0
@@ -93204,7 +93368,10 @@ columns:
 𲴀	rkjmf	
 𥓣	rkjmg	0
 䃉	rkjmj	0
+𥑭	rkjmo	
 䂥	rkjmq	0
+𥓼	rkjms	
+𭫑	rkjms	
 𱴸	rkjmt	0
 𲴀	rkjmt	0
 𥗋	rkjmw	0
@@ -93834,6 +94001,7 @@ columns:
 磵	rkrji	0
 𲳴	rkrji	0
 軄	rkrjk	
+𮁊	rkrjs	
 𲴃	rkrjx	0
 𥕞	rkrjz	0
 碧	rkrka	66249
@@ -94749,6 +94917,7 @@ columns:
 𮧾	rljmk	0
 𩐗	rljmn	0
 𮄴	rljmn	0
+𥩰	rljmo	
 韺	rljmp	0
 𩐻	rljmp	0
 䇇	rljmq	0
@@ -94872,6 +95041,7 @@ columns:
 𱷭	rlkln	0
 𲅿	rlklr	0
 𦁋	rlkls	0
+𫑕	rlkml	
 𬂄	rlkne	0
 𥫎	rlkng	0
 𥩢	rlkqe	0
@@ -95627,6 +95797,7 @@ columns:
 𰚍	rmjme	0
 𣯴	rmjmf	
 𨵽	rmjmj	0
+𨳽	rmjmo	
 𨳶	rmjmq	0
 𣯴	rmjmt	0
 𤪶	rmjnd	0
@@ -96353,6 +96524,7 @@ columns:
 鳦	rnci	0
 𩾐	rnci	0
 𪀤	rncjg	0
+𪆫	rncjs	
 𤤙	rncka	0
 𪂯	rnckg	0
 𤧦	rncth	0
@@ -96474,6 +96646,7 @@ columns:
 𪂳	rnjll	0
 𪇍	rnjlr	0
 𲍡	rnjlr	0
+𪀏	rnjmo	
 鸔	rnjmw	0
 𩾧	rnjri	0
 䳃	rnjrj	0
@@ -96806,6 +96979,7 @@ columns:
 𰹈	rrci	0
 𰹉	rrci	0
 𨎛	rrcjs	0
+𫐀	rrcjs	
 𨍱	rrckl	0
 𰹛	rrcmc	0
 𭒁	rrcne	0
@@ -97011,6 +97185,7 @@ columns:
 𨍜	rrhci	0
 𬧺	rrhdd	0
 輷	rrhde	0
+𨪖	rrhdj	0
 軥	rrhdk	0
 𨎂	rrhdk	0
 輖	rrhfd	
@@ -97025,6 +97200,7 @@ columns:
 𨋾	rrhhx	0
 𨋮	rrhji	0
 軳	rrhjs	0
+𤦡	rrhkb	
 軜	rrhke	
 𨍉	rrhkj	0
 𨋊	rrhkk	0
@@ -99126,6 +99302,7 @@ columns:
 扅	shjjx	1
 𨜽	shjjy	0
 𢩡	shjlk	0
+𪭘	shjmo	
 戺	shjsi	0
 𡯡	shjsi	0
 𢨪	shjsi	0
@@ -99446,6 +99623,8 @@ columns:
 턌	sjbww	0
 𫡳	sjcfo	0
 𢎝	sjci	0
+	sjci	0
+	sjci	0
 𦀱	sjcll	0
 𢑒	sjcne	0
 𠗻	sjcvd	0
@@ -100067,6 +100246,7 @@ columns:
 𠭙	sjlgc	0
 𠭜	sjlgc	0
 티	sjlgi	0
+	sjlgi	0
 𢑚	sjlgs	0
 𠘉	sjllx	0
 𠙐	sjlmq	0
@@ -100100,6 +100280,7 @@ columns:
 𢃳	sjmtj	0
 㓖	sjmtk	0
 𱟜	sjmtk	0
+𲓥	sjmtk	
 䢜	sjmtl	0
 𫹅	sjmtn	0
 𪂪	sjmtr	0
@@ -100110,11 +100291,16 @@ columns:
 𢑙	sjmwk	0
 𢑟	sjmwk	0
 𢼿	sjnbc	0
+丼	sjndi	0
 𬎾	sjne	0
 𠗋	sjnjx	0
+㣋	sjnkk	0
 𣪏	sjnqk	0
 𫛆	sjnrn	0
 𭩮	sjnsm	0
+𡌁	sjnvd	0
+𠛜	sjnyd	0
+𨚢	sjnyf	0
 井	sjo	68503
 𛄍	sjo	0
 𛄎	sjo	0
@@ -100926,6 +101112,7 @@ columns:
 𦧢	skmns	0
 㠯	skmo	0
 𡱡	skmo	0
+㠯	skmo	0
 𧒝	skmqq	0
 𱚴	skmre	0
 憇	skmsj	0
@@ -101442,6 +101629,7 @@ columns:
 凉	sllxi	57848
 𭂓	sllzi	0
 𗄋	slmvi	0
+𠂀	slndi	0
 𘣒	slndi	0
 𘣓	slndi	0
 𡯩	slne	0
@@ -101653,6 +101841,7 @@ columns:
 𲦺	smcjk	0
 𭫵	smcjq	0
 樑	smcjs	0
+𬄨	smcjs	
 𣕝	smcjv	0
 枻	smcka	0
 𬃍	smckb	0
@@ -102501,6 +102690,7 @@ columns:
 樾	smhkc	140
 枘	smhke	
 楤	smhkj	0
+楐	smhkj	
 𣓗	smhkj	0
 𪲨	smhkj	0
 𲥱	smhkk	0
@@ -102735,6 +102925,7 @@ columns:
 𣚃	smjjl	0
 𣟙	smjjl	0
 𨗐	smjjl	0
+𬄃	smjjm	
 楔	smjjp	4462
 槥	smjjs	0
 樔	smjjs	0
@@ -102779,6 +102970,7 @@ columns:
 㮿	smjmf	
 𰘠	smjmk	0
 𬂨	smjml	0
+柜	smjmo	
 𮲷	smjmo	0
 𣐡	smjmq	0
 𣜸	smjmr	0
@@ -106644,6 +106836,7 @@ columns:
 㶧	thhke	
 㷓	thhkj	0
 𬊡	thhkj	0
+𤋽	thhkj	
 𤆞	thhkk	0
 𮖮	thhkk	0
 𬊴	thhkl	0
@@ -106794,7 +106987,9 @@ columns:
 𤌱	thjmk	0
 𰟘	thjmk	0
 𪹼	thjmn	0
+炬	thjmo	
 𤇜	thjmq	0
+㮡	thjms	
 熚	thjmt	0
 爗	thjmt	0
 㷸	thjmt	0
@@ -107661,16 +107856,17 @@ columns:
 㶿	thtml	0
 𡦃	thtml	0
 𤌘	thtml	0
-𤍧	thtml	0
 𤐻	thtml	0
 𨖉	thtml	0
 𫑔	thtml	0
 𭭱	thtml	0
+𤍧	thtml	
 𦖽	thtmm	0
 瑩	thtmn	6556
 罃	thtmn	0
 膋	thtmn	0
 𠙦	thtmn	0
+𤍧	thtmn	0
 瑩	thtmn	0
 𤇾	thtmo	0
 𲮬	thtmp	0
@@ -108811,8 +109007,6 @@ columns:
 𰟊	tkgbb	0
 賞	tkgbo	118022
 𰶱	tkgbo	0
-直󠄁	tkgci	0
-直󠄂	tkgci	0
 悳	tkgcj	0
 㥁	tkgcj	0
 𫹦	tkgcj	0
@@ -108827,7 +109021,6 @@ columns:
 𧘏	tkgi	0
 𬡾	tkgje	0
 𰥑	tkgjk	0
-直󠄃	tkgjk	0
 𠁗	tkgjp	0
 𣂐	tkgjt	0
 𭣞	tkgkc	0
@@ -108850,7 +109043,6 @@ columns:
 𰅹	tkhjc	0
 𰅰	tkhjk	0
 𲠱	tkhjx	0
-直󠄅	tkhkf	0
 𪧡	tkhkj	0
 𮰐	tkhld	0
 𭻺	tkhlk	0
@@ -108863,7 +109055,6 @@ columns:
 𱂪	tkhph	0
 𧒾	tkhqh	0
 𪇁	tkhrn	0
-直󠄈	tkhsf	0
 𣥺	tkhsi	0
 當	tkhti	922488
 𛁡	tkhti	0
@@ -109077,7 +109268,6 @@ columns:
 𫵌	tkkms	
 𢦛	tkkmz	0
 直	tkko	922369
-直󠄄	tkko	0
 直	tkko	0
 直	tkko	0
 𢧨	tkkpj	0
@@ -109202,6 +109392,7 @@ columns:
 𦫛	tkmlj	0
 𱏎	tkmlj	0
 𮞚	tkmll	0
+𠦗	tkmlm	
 𭑓	tkmln	0
 𦤣	tkmlp	0
 𲑉	tkmlp	0
@@ -109275,7 +109466,6 @@ columns:
 𦈹	tknfe	0
 𧛹	tknhx	0
 䙂	tknjx	0
-直󠄉	tknlj	0
 𮈖	tknnl	0
 襁	tknqh	
 襁	tknqh	0
@@ -110908,6 +111098,7 @@ columns:
 㢤	vdhkg	
 㦲	vdhkg	
 𰙦	vdhkg	
+堺	vdhkj	
 圽	vdhkk	0
 䳣	vdhkr	
 𰊐	vdhkt	0
@@ -111168,6 +111359,7 @@ columns:
 𱗸	vdjmc	0
 𭏬	vdjmf	
 𰊡	vdjmk	0
+𱖑	vdjmo	
 垊	vdjmq	0
 𫭵	vdjmr	0
 𭏬	vdjmt	0
@@ -113311,6 +113503,7 @@ columns:
 𱀓	vhmmn	0
 𲉔	vhmmn	0
 𨸏	vhmmo	0
+⻕	vhmmo	0
 𨽝	vhmms	
 𤒮	vhmmt	0
 𤓫	vhmmt	0
@@ -113702,6 +113895,7 @@ columns:
 觃	vjlzi	0
 𬤛	vjmkj	0
 𣃅	vjmkn	0
+讵	vjmo	
 𠦛	vjmtk	
 𬦼	vjnci	0
 斥	vjndi	42073
@@ -114808,6 +115002,7 @@ columns:
 𭷤	vkjmg	0
 𰎤	vkjmg	
 㟭	vkjmj	0
+岠	vkjmo	
 岷	vkjmq	835
 𡶗	vkjmq	0
 𰎤	vkjmq	0
@@ -115413,6 +115608,7 @@ columns:
 𡹰	vkmlf	0
 𡽝	vkmlg	0
 嵫	vkmll	
+𣤷	vkmll	
 嵫	vkmll	
 㟐	vkmlo	0
 𭖘	vkmlv	0
@@ -116785,6 +116981,7 @@ columns:
 𰵖	vmci	0
 𰢦	vmcja	0
 𰋖	vmcjj	0
+𰌕	vmcjm	
 𮇹	vmcjs	0
 𥹑	vmcka	0
 𫍝	vmckb	0
@@ -117138,6 +117335,7 @@ columns:
 䊐	vmjll	0
 𫃏	vmjll	0
 𫃓	vmjlr	0
+粔	vmjmo	
 籾	vmjnd	0
 谟	vmjpd	843
 𪅒	vmjrn	0
@@ -118160,6 +118358,7 @@ columns:
 𩳃	vsjgo	0
 𧰠	vsjkc	0
 𱤅	vsjkk	0
+壾	vsjmo	
 讲	vsjo	134591
 𧯿	vsjtk	0
 𰿳	vsjwo	0
@@ -119641,6 +119840,7 @@ columns:
 𠎯	wcjkk	0
 𭯰	wcjmq	0
 𡿬	wcjri	0
+𠍲	wcjsm	
 𬯴	wcjwc	0
 𢘂	wcjxo	0
 𢛧	wcjxo	0
@@ -119950,7 +120150,6 @@ columns:
 𬖳	wfccu	
 含	wfcdk	
 𲂘	wfcdk	
-㋿	wfcdk	
 슪	wfcdl	0
 𲭕	wfcfa	
 𭝯	wfcfi	
@@ -120354,6 +120553,7 @@ columns:
 𢞋	wfpjx	0
 㒎	wfplf	0
 𬾓	wfqho	0
+㋿	wfrdk	
 슾	wfrfi	0
 㺱	wfrnd	0
 㑌	wfro	0
@@ -120447,6 +120647,7 @@ columns:
 𨥷	wfvdj	
 𫩧	wfvdk	0
 𫅜	wfvdk	
+㋿	wfvdk	
 𬹴	wfvdo	0
 𱖌	wfvdu	0
 𱎫	wfve	0
@@ -121141,6 +121342,7 @@ columns:
 𠌫	wjmfo	
 𠊽	wjmji	0
 𠇧	wjmnd	0
+佢	wjmo	
 𪜳	wjmqi	0
 𠌫	wjmtk	0
 𠎖	wjmvm	0
@@ -121680,6 +121882,7 @@ columns:
 𩟻	wkjlt	0
 傶	wkjlx	0
 饆	wkjmf	
+𫗎	wkjmo	
 饆	wkjmt	0
 𳋦	wkjmt	0
 𩚒	wkjnd	0
@@ -123104,7 +123307,6 @@ columns:
 𬖳	wnccu	0
 含	wncdk	134737
 𲂘	wncdk	0
-㋿	wncdk	0
 𲭕	wncfa	0
 𭝯	wncfi	0
 貪	wncgb	58506
@@ -123246,7 +123448,7 @@ columns:
 𲣪	wnvcu	0
 𨥷	wnvdj	0
 𫅜	wnvdk	0
-㋿	wnvdk	
+㋿	wnvdk	0
 領	wnvge	241339
 領	wnvge	0
 𥅍	wnvgm	0
@@ -127617,6 +127819,7 @@ columns:
 锶	xjhjx	69
 锪	xjhkj	10
 𬭥	xjhkj	0
+𰾛	xjhkj	
 䥼	xjhkk	0
 镙	xjhls	0
 𮷼	xjhlt	0
@@ -127691,6 +127894,7 @@ columns:
 𲈚	xjjll	0
 𰽾	xjjlr	0
 钔	xjjme	8
+钜	xjjmo	
 𲇸	xjjmq	0
 𲇰	xjjnd	0
 𮸅	xjjre	0
@@ -128258,6 +128462,7 @@ columns:
 𱊨	xncfs	0
 𬷻	xnci	0
 𱉇	xnci	0
+𱊨	xncjs	
 𲍬	xncma	0
 𱉙	xndkb	0
 鸵	xndlb	504
@@ -128341,6 +128546,7 @@ columns:
 𦏄	xpgfi	0
 𲹐	xpgfk	0
 𲉇	xpjmc	0
+𱻐	xpjmo	
 羠	xpkgi	0
 𬙺	xpkmc	0
 𮊮	xpllu	0
@@ -128922,6 +129128,7 @@ columns:
 𨺯	yfhjx	0
 𨻁	yfhjx	0
 𨻞	yfhkd	0
+𨺬	yfhkj	
 騭	yfhlb	252
 𨹀	yfhlb	0
 𨽥	yfhlb	0
@@ -129808,6 +130015,7 @@ columns:
 醌	yjllb	2
 𨣅	yjmcu	0
 𨢡	yjmfo	
+䣰	yjmo	
 𨢡	yjmtk	0
 䤖	yjmwk	0
 𠫟	yjnsi	0
@@ -130369,6 +130577,7 @@ columns:
 𥳼	yscjl	0
 簗	yscjs	0
 𥱋	yscjs	0
+𮆒	yscjs	
 𥱼	yscjt	0
 𮆛	yscjt	0
 篞	yscjv	0
@@ -131122,6 +131331,7 @@ columns:
 𥵒	ysjmg	0
 𥴲	ysjmj	0
 𮆷	ysjml	0
+𥬙	ysjmo	
 笢	ysjmq	0
 𥲏	ysjmq	0
 𣰖	ysjmr	0
@@ -132719,6 +132929,7 @@ columns:
 𱫔	yxsbb	0
 𣙬	yxsfm	0
 𧢀	yxsgj	0
+𣙬	yxsjm	
 𨢑	yxskb	0
 𮞶	yxslr	0
 栗	yxsme	22030
