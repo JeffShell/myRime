@@ -39,7 +39,7 @@ function this.func(input, env)
         for cand in input:iter() do
             local text = cand.text
             -- 保留標點類候選（可依需求調整/刪除）
-            if cand.type == "punct" then
+            if cand.type == "punct" or cand.type == "macro" then
                 yield(cand)
             elseif utf8_len(text) <= env.max_candidate_length then
                 yield(cand)

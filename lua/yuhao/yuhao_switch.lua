@@ -733,6 +733,24 @@ local function tr_handle_macros(env, ctx, seg, input)
     local name, args = get_macro_args(input, namespaces:config(env).funckeys.macro)
     local macro = namespaces:config(env).macros[name]
     if macro then
+        local eval_only = #macro > 0
+        for _, item in ipairs(macro) do
+            if item.type ~= macro_types.eval then
+                eval_only = false
+                break
+            end
+        end
+        if eval_only then
+            for i, item in ipairs(macro) do
+                local ok, text = pcall(item.get_text, item, args, "eval")
+                if ok and #text ~= 0 then
+                    local cand = Candidate("macro", seg.start, seg._end, text, item.name .. index_indicators[i])
+                    cand.quality = 1000 - i
+                    yield(cand)
+                end
+            end
+            return
+        end
         -- 檢查是否為 menu 類型
         if macro[1] and macro[1].type == macro_types.menu then
             -- menu 類型，為每個項生成一個候選
